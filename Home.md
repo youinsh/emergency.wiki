@@ -6,7 +6,7 @@
 
 ## 用户--后台用户登录
 ```
-POST  /api/v1/system/login/
+POST  /api/v1/user/system/login/
 ```
 ### 参数
 
@@ -18,7 +18,7 @@ POST  /api/v1/system/login/
 
 #### 请求示例
 ```json
-POST  /api/v1/system/login/
+POST  /api/v1/user/system/login/
 
 Content-Type: application/json
 {
@@ -40,7 +40,7 @@ Content-Type: application/json
 
 ## 用户--创建后台用户
 ```
-POST  /api/v1/system/create_user/
+POST  /api/v1/user/system/create_user/
 ```
 ### 参数
 
@@ -56,7 +56,7 @@ POST  /api/v1/system/create_user/
 
 #### 请求示例
 ```json
-POST  /api/v1/system/create_user/
+POST  /api/v1/user/system/create_user/
 
 Content-Type: application/json
 {
@@ -78,7 +78,7 @@ Content-Type: application/json
 
 ## 用户--创建前台用户
 ```
-POST  /api/v1/create_ordinary_user/
+POST  /api/v1/user/create_ordinary_user/
 ```
 ### 参数
 
@@ -93,7 +93,7 @@ POST  /api/v1/create_ordinary_user/
 
 #### 请求示例
 ```json
-POST  /api/v1/create_ordinary_user/
+POST  /api/v1/user/create_ordinary_user/
 
 Content-Type: application/json
 {
@@ -116,7 +116,7 @@ Content-Type: application/json
 
 ## 用户--人员管理-人员列表
 ```
-GET /api/v1/personnel_list/
+GET /api/v1/user/personnel_list/
 ```
 ### 参数
 
@@ -126,7 +126,7 @@ GET /api/v1/personnel_list/
 #### 请求示例
 
 ```json
-GET /api/v1/personnel_list/
+GET /api/v1/user/personnel_list/
 
 Content-Type: application/json
 
@@ -172,7 +172,7 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## 用户--可添加部门的人员列表
 ```
-GET /api/v1/list_user/
+GET /api/v1/user/list_user/
 ```
 ### 参数
 
@@ -182,7 +182,7 @@ GET /api/v1/list_user/
 #### 请求示例
 
 ```json
-GET /api/v1/list_user/
+GET /api/v1/user/list_user/
 
 Content-Type: application/json
 
@@ -213,7 +213,7 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## 用户--从部门删除用户
 ```
-POST  /api/v1/del_personnel/
+POST  /api/v1/user/del_personnel/
 ```
 ### 参数
 
@@ -223,7 +223,7 @@ POST  /api/v1/del_personnel/
 
 #### 请求示例
 ```json
-POST  /api/v1/del_personnel/
+POST  /api/v1/user/del_personnel/
 
 Content-Type: application/json
 {
@@ -242,7 +242,7 @@ Content-Type: application/json
 
 ## 用户--修改用户信息
 ```
-POST  /api/v1/del_personnel/
+POST  /api/v1/user/del_personnel/
 ```
 ### 参数
 
@@ -256,7 +256,7 @@ POST  /api/v1/del_personnel/
 
 #### 请求示例
 ```json
-POST  /api/v1/del_personnel/
+POST  /api/v1/user/del_personnel/
 参数不修改的不用带入接口，修改哪个带入哪个
 Content-Type: application/json
 {
@@ -333,7 +333,7 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 ## 部门--创建部门
 ```
-POST  /api/v1/create_department/
+POST  /api/v1/enterprise/create_department/
 ```
 ### 参数
 
@@ -344,7 +344,7 @@ POST  /api/v1/create_department/
 
 #### 请求示例
 ```json
-POST  /api/v1/create_department/
+POST  /api/v1/enterprise/create_department/
 
 Content-Type: application/json
 {
@@ -363,7 +363,7 @@ Content-Type: application/json
 
 ## 部门--删除部门
 ```
-POST  /api/v1/del_department/
+POST  /api/v1/enterprise/del_department/
 ```
 ### 参数
 
@@ -373,7 +373,7 @@ POST  /api/v1/del_department/
 
 #### 请求示例
 ```json
-POST  /api/v1/del_department/
+POST  /api/v1/enterprise/del_department/
 
 Content-Type: application/json
 {
@@ -392,7 +392,7 @@ Content-Type: application/json
 
 ## 部门--修改部门信息
 ```
-POST  /api/v1/up_department/
+POST  /api/v1/enterprise/up_department/
 ```
 ### 参数
 
@@ -405,7 +405,7 @@ POST  /api/v1/up_department/
 
 #### 请求示例
 ```json
-POST  /api/v1/up_department/
+POST  /api/v1/enterprise/up_department/
 修改哪个参数带入哪个参数，不修改不带入
 Content-Type: application/json
 {
