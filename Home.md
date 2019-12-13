@@ -11,7 +11,7 @@
   - [参数](#%E5%8F%82%E6%95%B0-1)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-1)
   - [返回](#%E8%BF%94%E5%9B%9E-1)
-- [用户--普通用户登录](#%E7%94%A8%E6%88%B7--%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E7%99%BB%E5%BD%95)
+- [用户--pc普通用户登录](#%E7%94%A8%E6%88%B7--pc%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E7%99%BB%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-2)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-2)
   - [返回](#%E8%BF%94%E5%9B%9E-2)
@@ -123,6 +123,22 @@
   - [参数](#%E5%8F%82%E6%95%B0-29)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-29)
   - [返回](#%E8%BF%94%E5%9B%9E-29)
+- [用户--小程序 APP登录](#%E7%94%A8%E6%88%B7--%E5%B0%8F%E7%A8%8B%E5%BA%8F-app%E7%99%BB%E5%BD%95)
+  - [参数](#%E5%8F%82%E6%95%B0-30)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-30)
+  - [返回](#%E8%BF%94%E5%9B%9E-30)
+- [用户--对应的leancloud推送的id](#%E7%94%A8%E6%88%B7--%E5%AF%B9%E5%BA%94%E7%9A%84leancloud%E6%8E%A8%E9%80%81%E7%9A%84id)
+  - [参数](#%E5%8F%82%E6%95%B0-31)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-31)
+  - [返回](#%E8%BF%94%E5%9B%9E-31)
+- [用户--对应的leancloud推送的id](#%E7%94%A8%E6%88%B7--%E5%AF%B9%E5%BA%94%E7%9A%84leancloud%E6%8E%A8%E9%80%81%E7%9A%84id-1)
+  - [参数](#%E5%8F%82%E6%95%B0-32)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-32)
+  - [返回](#%E8%BF%94%E5%9B%9E-32)
+- [报警--无人接警时自动转发紧急联系人](#%E6%8A%A5%E8%AD%A6--%E6%97%A0%E4%BA%BA%E6%8E%A5%E8%AD%A6%E6%97%B6%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%8F%91%E7%B4%A7%E6%80%A5%E8%81%94%E7%B3%BB%E4%BA%BA)
+  - [参数](#%E5%8F%82%E6%95%B0-33)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-33)
+  - [返回](#%E8%BF%94%E5%9B%9E-33)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -208,7 +224,7 @@ Content-Type: application/json
 ```
 
 
-## 用户--普通用户登录
+## 用户--pc普通用户登录
 ```
 POST  /api/v1/user/login/
 ```
@@ -241,6 +257,7 @@ Content-Type: application/json
     }
 }
 ```
+
 
 ## 用户--创建后台用户
 ```
@@ -867,7 +884,7 @@ Content-Type: application/json
 
 ## 房间--获取房间token
 ```
-GET /api/v1/course/fetch_room_token/{{id}}/
+GET /api/v1/course/fetch_room_token/{{alarm_info_id}}(报警记录的id)/
 ```
 ### 参数
 
@@ -877,7 +894,7 @@ GET /api/v1/course/fetch_room_token/{{id}}/
 #### 请求示例
 
 ```json
-GET /api/v1/course/fetch_room_token/{{id}}/
+GET /api/v1/course/fetch_room_token/{{alarm_info_id}}/
 
 Content-Type: application/json
 
@@ -964,7 +981,7 @@ Content-Type: application/json
 
 ## 房间--获取房间观看拉流地址
 ```
-GET /api/v1/course/get_stream_url/{{id}}
+GET /api/v1/course/get_stream_url/{{alarm_info_id}}(报警记录的id)
 ```
 ### 参数
 
@@ -974,7 +991,7 @@ GET /api/v1/course/get_stream_url/{{id}}
 #### 请求示例
 
 ```json
-GET /api/v1/course/get_stream_url/{{id}}
+GET /api/v1/course/get_stream_url/{{alarm_info_id}}
 
 Content-Type: application/json
 
@@ -1303,5 +1320,137 @@ Content-Type: application/json
     "msg": "success"
 }
 ```
+## 用户--小程序 APP登录
+```
+POST  /api/v1/user/mobile_login/
+```
+### 参数
 
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|username|`str`|是|用户名|
+|password|`str`|是|密码|
+
+
+#### 请求示例
+```json
+POST  /api/v1/user/mobile_login/
+
+Content-Type: application/json
+{
+    "username":"xxx",
+    "password":"xxx"
+}
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "code": 200,
+    "result": {
+        "jwt_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NzI1Mjk0ODIsImVtYWlsIjoiIiwidXNlcm5hbWUiOiJhZGFtIiwidXNlcl9pZCI6Mn0.OaPS5gC5ka_aqUqPNbLLyZXPHCo75onRPff3bZx1ctg",
+        "exprise_time": 1572529482
+    }
+}
+```
+## 用户--对应的leancloud推送的id
+```
+POST  /api/v1/user/update_leancloud_id/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|installationid|`str`|是|leancloud的推送id|
+
+
+#### 请求示例
+```json
+POST  /api/v1/user/update_leancloud_id/
+
+Content-Type: application/json
+{
+    "installationid":"xxxxxxxxx",
+}
+```
+### 返回
+```json
+{
+    "result": {},
+    "msg": "success",
+    "code": 200
+}
+}
+```
+## 用户--对应的leancloud推送的id
+```
+POST  /api/v1/user/push_message/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|alarm_info_id|`str`|是|报警记录的id|
+|user_list|`list`|是|要推送的用户列表|
+|room_id|`str`|是|房间id|
+
+
+#### 请求示例
+```json
+POST  /api/v1/user/push_message/
+
+Content-Type: application/json
+{
+    "alarm_info_id":"xxxxxxxxx",
+    "user_list":[{"user_id":"aafddb36180511eabc5100163e0035bf", "phone":"13526286822"},
+                 {"user_id":"be0fb30e19a711eabc5100163e0035bf", "phone":"18121287785"}
+                ],
+    "room_id":"xxxxxxxxx",
+}
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "code": 200,
+    "result": {
+        "success_phone": ["46", "47"],
+        "lost_phone": []
+    }
+}
+}
+```
+## 报警--无人接警时自动转发紧急联系人
+```
+POST  /api/v1/course/auto_receiving_alarm/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|user_id|`int`|是|报警人id|
+|enterprise_id|`int`|是|企业id|
+|alarm_type|`int`|是|报警类型id|
+|alarm_area|`str`|是|报警地区|
+
+#### 请求示例
+```json
+POST  /api/v1/course/auto_receiving_alarm/
+
+Content-Type: application/json
+{
+    "user_id": 49,
+    "enterprise_id": 8,
+    "alarm_type": 2,
+    "alarm_area": "吴中路合川路路口"
+}
+```
+### 返回
+```json
+{
+    "result": {},
+    "msg": "success",
+    "code": 200
+}
+```
 
