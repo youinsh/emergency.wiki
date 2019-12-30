@@ -163,6 +163,10 @@
   - [参数](#%E5%8F%82%E6%95%B0-39)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-39)
   - [返回](#%E8%BF%94%E5%9B%9E-39)
+- [报警--获取正在处理的报警事件](#%E6%8A%A5%E8%AD%A6--%E8%8E%B7%E5%8F%96%E6%AD%A3%E5%9C%A8%E5%A4%84%E7%90%86%E7%9A%84%E6%8A%A5%E8%AD%A6%E4%BA%8B%E4%BB%B6)
+  - [参数](#%E5%8F%82%E6%95%B0-40)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-40)
+  - [返回](#%E8%BF%94%E5%9B%9E-40)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -1726,6 +1730,50 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 {
     "result": {},
     "msg": "已生成录播",
+    "code": 200
+}
+```
+
+
+## 报警--获取正在处理的报警事件
+```
+GET  /api/v1/course/alarm/processing/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|enterprise_id|`int`|是|企业id|
+
+#### 请求示例
+```json
+GET  /api/v1/course/alarm/processing/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+```
+### 返回
+```json
+{
+    "result": [
+        {
+            "id": 4, //报警记录id
+            "alarm_user": "weihua003",  //报警人
+            "create_time": "2019-12-02T14:17:05", //报警时间
+            "alarm_type": "打架", //报警类型
+            "alarm_area": "上海市闵行区沪闵路6258号"  //报警地点
+        },
+        {
+            "id": 5,
+            "alarm_user": "weihua002",
+            "create_time": "2019-12-02T14:17:29",
+            "alarm_type": "盗窃",
+            "alarm_area": "上海市闵行区沪闵路6258号"
+        }
+    ],
+    "msg": "success",
     "code": 200
 }
 ```
