@@ -83,75 +83,75 @@
   - [参数](#%E5%8F%82%E6%95%B0-19)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-19)
   - [返回](#%E8%BF%94%E5%9B%9E-19)
-- [用户--渠道-获取渠道信息](#%E7%94%A8%E6%88%B7--%E6%B8%A0%E9%81%93-%E8%8E%B7%E5%8F%96%E6%B8%A0%E9%81%93%E4%BF%A1%E6%81%AF)
+- [用户--小程序登录](#%E7%94%A8%E6%88%B7--%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%99%BB%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-20)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-20)
   - [返回](#%E8%BF%94%E5%9B%9E-20)
-- [用户--小程序登录](#%E7%94%A8%E6%88%B7--%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%99%BB%E5%BD%95)
+- [房间--房间列表](#%E6%88%BF%E9%97%B4--%E6%88%BF%E9%97%B4%E5%88%97%E8%A1%A8)
   - [参数](#%E5%8F%82%E6%95%B0-21)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-21)
   - [返回](#%E8%BF%94%E5%9B%9E-21)
-- [房间--房间列表](#%E6%88%BF%E9%97%B4--%E6%88%BF%E9%97%B4%E5%88%97%E8%A1%A8)
+- [房间--创建房间](#%E6%88%BF%E9%97%B4--%E5%88%9B%E5%BB%BA%E6%88%BF%E9%97%B4)
   - [参数](#%E5%8F%82%E6%95%B0-22)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-22)
   - [返回](#%E8%BF%94%E5%9B%9E-22)
-- [房间--创建房间](#%E6%88%BF%E9%97%B4--%E5%88%9B%E5%BB%BA%E6%88%BF%E9%97%B4)
+- [房间--获取房间token](#%E6%88%BF%E9%97%B4--%E8%8E%B7%E5%8F%96%E6%88%BF%E9%97%B4token)
   - [参数](#%E5%8F%82%E6%95%B0-23)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-23)
   - [返回](#%E8%BF%94%E5%9B%9E-23)
-- [房间--获取房间token](#%E6%88%BF%E9%97%B4--%E8%8E%B7%E5%8F%96%E6%88%BF%E9%97%B4token)
+- [房间--修改房间信息](#%E6%88%BF%E9%97%B4--%E4%BF%AE%E6%94%B9%E6%88%BF%E9%97%B4%E4%BF%A1%E6%81%AF)
   - [参数](#%E5%8F%82%E6%95%B0-24)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-24)
   - [返回](#%E8%BF%94%E5%9B%9E-24)
-- [房间--修改房间信息](#%E6%88%BF%E9%97%B4--%E4%BF%AE%E6%94%B9%E6%88%BF%E9%97%B4%E4%BF%A1%E6%81%AF)
+- [房间--删除房间](#%E6%88%BF%E9%97%B4--%E5%88%A0%E9%99%A4%E6%88%BF%E9%97%B4)
   - [参数](#%E5%8F%82%E6%95%B0-25)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-25)
   - [返回](#%E8%BF%94%E5%9B%9E-25)
-- [房间--删除房间](#%E6%88%BF%E9%97%B4--%E5%88%A0%E9%99%A4%E6%88%BF%E9%97%B4)
+- [房间--获取房间观看拉流地址](#%E6%88%BF%E9%97%B4--%E8%8E%B7%E5%8F%96%E6%88%BF%E9%97%B4%E8%A7%82%E7%9C%8B%E6%8B%89%E6%B5%81%E5%9C%B0%E5%9D%80)
   - [参数](#%E5%8F%82%E6%95%B0-26)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-26)
   - [返回](#%E8%BF%94%E5%9B%9E-26)
-- [房间--获取房间观看拉流地址](#%E6%88%BF%E9%97%B4--%E8%8E%B7%E5%8F%96%E6%88%BF%E9%97%B4%E8%A7%82%E7%9C%8B%E6%8B%89%E6%B5%81%E5%9C%B0%E5%9D%80)
+- [报警--创建报警类型](#%E6%8A%A5%E8%AD%A6--%E5%88%9B%E5%BB%BA%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B)
   - [参数](#%E5%8F%82%E6%95%B0-27)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-27)
   - [返回](#%E8%BF%94%E5%9B%9E-27)
-- [报警--创建报警类型](#%E6%8A%A5%E8%AD%A6--%E5%88%9B%E5%BB%BA%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B)
+- [报警--报警类型列表](#%E6%8A%A5%E8%AD%A6--%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B%E5%88%97%E8%A1%A8)
   - [参数](#%E5%8F%82%E6%95%B0-28)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-28)
   - [返回](#%E8%BF%94%E5%9B%9E-28)
-- [报警--报警类型列表](#%E6%8A%A5%E8%AD%A6--%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B%E5%88%97%E8%A1%A8)
+- [报警--删除报警类型](#%E6%8A%A5%E8%AD%A6--%E5%88%A0%E9%99%A4%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B)
   - [参数](#%E5%8F%82%E6%95%B0-29)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-29)
   - [返回](#%E8%BF%94%E5%9B%9E-29)
-- [报警--删除报警类型](#%E6%8A%A5%E8%AD%A6--%E5%88%A0%E9%99%A4%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B)
+- [报警--更新报警类型](#%E6%8A%A5%E8%AD%A6--%E6%9B%B4%E6%96%B0%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B)
   - [参数](#%E5%8F%82%E6%95%B0-30)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-30)
   - [返回](#%E8%BF%94%E5%9B%9E-30)
-- [报警--更新报警类型](#%E6%8A%A5%E8%AD%A6--%E6%9B%B4%E6%96%B0%E6%8A%A5%E8%AD%A6%E7%B1%BB%E5%9E%8B)
+- [报警--报警统计记录](#%E6%8A%A5%E8%AD%A6--%E6%8A%A5%E8%AD%A6%E7%BB%9F%E8%AE%A1%E8%AE%B0%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-31)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-31)
   - [返回](#%E8%BF%94%E5%9B%9E-31)
-- [报警--报警统计记录](#%E6%8A%A5%E8%AD%A6--%E6%8A%A5%E8%AD%A6%E7%BB%9F%E8%AE%A1%E8%AE%B0%E5%BD%95)
+- [报警--新报警记录](#%E6%8A%A5%E8%AD%A6--%E6%96%B0%E6%8A%A5%E8%AD%A6%E8%AE%B0%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-32)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-32)
   - [返回](#%E8%BF%94%E5%9B%9E-32)
-- [报警--新报警记录](#%E6%8A%A5%E8%AD%A6--%E6%96%B0%E6%8A%A5%E8%AD%A6%E8%AE%B0%E5%BD%95)
+- [报警--新参与记录](#%E6%8A%A5%E8%AD%A6--%E6%96%B0%E5%8F%82%E4%B8%8E%E8%AE%B0%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-33)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-33)
   - [返回](#%E8%BF%94%E5%9B%9E-33)
-- [报警--新参与记录](#%E6%8A%A5%E8%AD%A6--%E6%96%B0%E5%8F%82%E4%B8%8E%E8%AE%B0%E5%BD%95)
+- [报警--参与者记录](#%E6%8A%A5%E8%AD%A6--%E5%8F%82%E4%B8%8E%E8%80%85%E8%AE%B0%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-34)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-34)
   - [返回](#%E8%BF%94%E5%9B%9E-34)
-- [报警--参与者记录](#%E6%8A%A5%E8%AD%A6--%E5%8F%82%E4%B8%8E%E8%80%85%E8%AE%B0%E5%BD%95)
+- [用户--APP登录](#%E7%94%A8%E6%88%B7--app%E7%99%BB%E5%BD%95)
   - [参数](#%E5%8F%82%E6%95%B0-35)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-35)
   - [返回](#%E8%BF%94%E5%9B%9E-35)
-- [用户--APP登录](#%E7%94%A8%E6%88%B7--app%E7%99%BB%E5%BD%95)
+- [用户--对应的leancloud推送的id](#%E7%94%A8%E6%88%B7--%E5%AF%B9%E5%BA%94%E7%9A%84leancloud%E6%8E%A8%E9%80%81%E7%9A%84id)
   - [参数](#%E5%8F%82%E6%95%B0-36)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-36)
   - [返回](#%E8%BF%94%E5%9B%9E-36)
-- [用户--对应的leancloud推送的id](#%E7%94%A8%E6%88%B7--%E5%AF%B9%E5%BA%94%E7%9A%84leancloud%E6%8E%A8%E9%80%81%E7%9A%84id)
+- [用户--IOS对应的leancloud推送的deviceToken](#%E7%94%A8%E6%88%B7--ios%E5%AF%B9%E5%BA%94%E7%9A%84leancloud%E6%8E%A8%E9%80%81%E7%9A%84devicetoken)
   - [参数](#%E5%8F%82%E6%95%B0-37)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-37)
   - [返回](#%E8%BF%94%E5%9B%9E-37)
@@ -159,18 +159,22 @@
   - [参数](#%E5%8F%82%E6%95%B0-38)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-38)
   - [返回](#%E8%BF%94%E5%9B%9E-38)
-- [报警--无人接警时自动转发紧急联系人](#%E6%8A%A5%E8%AD%A6--%E6%97%A0%E4%BA%BA%E6%8E%A5%E8%AD%A6%E6%97%B6%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%8F%91%E7%B4%A7%E6%80%A5%E8%81%94%E7%B3%BB%E4%BA%BA)
+- [用户--推送消息到IOS端APP](#%E7%94%A8%E6%88%B7--%E6%8E%A8%E9%80%81%E6%B6%88%E6%81%AF%E5%88%B0ios%E7%AB%AFapp)
   - [参数](#%E5%8F%82%E6%95%B0-39)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-39)
   - [返回](#%E8%BF%94%E5%9B%9E-39)
-- [报警--结束直播，生成录播](#%E6%8A%A5%E8%AD%A6--%E7%BB%93%E6%9D%9F%E7%9B%B4%E6%92%AD%E7%94%9F%E6%88%90%E5%BD%95%E6%92%AD)
+- [报警--无人接警时自动转发紧急联系人](#%E6%8A%A5%E8%AD%A6--%E6%97%A0%E4%BA%BA%E6%8E%A5%E8%AD%A6%E6%97%B6%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%8F%91%E7%B4%A7%E6%80%A5%E8%81%94%E7%B3%BB%E4%BA%BA)
   - [参数](#%E5%8F%82%E6%95%B0-40)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-40)
   - [返回](#%E8%BF%94%E5%9B%9E-40)
-- [报警--获取正在处理的报警事件](#%E6%8A%A5%E8%AD%A6--%E8%8E%B7%E5%8F%96%E6%AD%A3%E5%9C%A8%E5%A4%84%E7%90%86%E7%9A%84%E6%8A%A5%E8%AD%A6%E4%BA%8B%E4%BB%B6)
+- [报警--结束直播，生成录播](#%E6%8A%A5%E8%AD%A6--%E7%BB%93%E6%9D%9F%E7%9B%B4%E6%92%AD%E7%94%9F%E6%88%90%E5%BD%95%E6%92%AD)
   - [参数](#%E5%8F%82%E6%95%B0-41)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-41)
   - [返回](#%E8%BF%94%E5%9B%9E-41)
+- [报警--获取正在处理的报警事件](#%E6%8A%A5%E8%AD%A6--%E8%8E%B7%E5%8F%96%E6%AD%A3%E5%9C%A8%E5%A4%84%E7%90%86%E7%9A%84%E6%8A%A5%E8%AD%A6%E4%BA%8B%E4%BB%B6)
+  - [参数](#%E5%8F%82%E6%95%B0-42)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-42)
+  - [返回](#%E8%BF%94%E5%9B%9E-42)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -989,47 +993,6 @@ Content-Type: application/json
 ```
 
 
-
-## 用户--渠道-获取渠道信息
-```
-POST  /api/v1/user/system/channel_info/
-```
-### 参数
-
-|名称|类型|是否必须|描述|
-|----|----|----|----|
-|identity|`str`|是|渠道标识|
-|enterprise_id|`str`|是|企业id|
-
-
-#### 请求示例
-```json
-POST  /api/v1/user/system/channel_info/
-Content-Type: application/json
-{
-	"identity":"local",
-	"enterprise_id":"3"
-}
-```
-### 返回
-```json
-{
-    "code": 200,
-    "result": {
-        "id": 1,//渠道id
-        "channel_name": "张军测试",//渠道名称
-        "identity": "local",//渠道标识
-        "api_url": "https://apitest2.youinsh.cn",//渠道请求api域名
-        "enterprise_id": "2",//渠道的企业id
-        "active": 1,//是否有效
-        "create_time": "2019-12-16T12:12:02"//创建时间
-    },
-    "msg": "success"
-}
-```
-
-
-
 ## 用户--小程序登录
 ```
 POST  /api/v1/user/wechat_sns_login/
@@ -1672,6 +1635,36 @@ Content-Type: application/json
 ```
 
 
+## 用户--IOS对应的leancloud推送的deviceToken
+```
+POST  /api/v1/user/update_ios_devicetoken/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|deviceToken|`str`|是|设备唯一标示deviceToken|
+
+
+#### 请求示例
+```json
+POST  /api/v1/user/update_ios_devicetoken/
+
+Content-Type: application/json
+{
+    "deviceToken":"xxxxxxxxx",
+}
+```
+### 返回
+```json
+{
+    "result": {},
+    "msg": "success",
+    "code": 200
+}
+```
+
+
 
 ## 用户--推送消息到APP
 ```
@@ -1715,6 +1708,50 @@ Content-Type: application/json
     }
 }
 ```
+
+## 用户--推送消息到IOS端APP
+```
+POST  /api/v1/user/ios_push_message/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|alarm_info_id|`str`|是|报警记录的id|
+|user_list|`list`|是|要推送的用户列表|
+|room_id|`str`|是|房间id|
+
+
+#### 请求示例
+```json
+POST  /api/v1/user/ios_push_message/
+
+Content-Type: application/json
+{
+    "alarm_info_id":"xxxxxxxxx",
+    "user_list":[
+                    {"user_id":"2", //user的id
+                    "phone":"13526286822"//用户tel
+                    },
+                     {"user_id":"3", 
+                     "phone":"18121287785"
+                     }
+                    ],
+    "room_id":"xxxxxxxxx",
+}
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "code": 200,
+    "result": {
+        "success_phone": ["46", "47"],
+        "lost_phone": []
+    }
+}
+```
+
 
 
 
