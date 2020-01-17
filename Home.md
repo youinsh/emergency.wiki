@@ -1917,3 +1917,249 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     "code": 200
 }
 ```
+
+## 报警--开启或者关闭当前报警的直播
+```
+POST  /api/v1/course/living/turn_off/{{alarm_info_id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|living_type|`str`|是|on表示开启，off表示关闭|
+|living_title|`str`|当living_type为on时必填|直播标题|
+#### 请求示例
+```json
+POST  /api/v1/course/living/turn_off/1086/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "result": {},
+    "msg": "success",
+    "code": 200
+}
+```
+
+
+
+## 报警--直播获取房间信息
+```
+GET  /api/v1/course/living/video_info/{{alarm_info_id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+#### 请求示例
+```json
+GET  /api/v1/course/living/video_info/1086/
+
+Content-Type: application/json
+
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "result": {
+        "id": 1086,
+        "alarm_area": "上海市闵行区红松路101-1",
+        "living_on": true,
+        "living_title": "开始直播咯",
+        "course": {
+            "id": 44,
+            "video_id": "595e017e1a6d11eabc5100163e0035bf",
+            "title": "a",
+            "description": "af",
+            "video_image": ""
+        },
+        "channel_info": {
+            "id": 1082,
+            "chat_room_id": "5e19988b21b47e00735c8d2a",
+            "url_rtmp": "rtmp://pili-live-rtmp.live.emergency.youinsh.cn/emergency/1578735755/",
+            "url_flv": "https://pili-live-hdl.live.emergency.youinsh.cn/emergency/1578735755.flv",
+            "url_hls": "https://pili-live-hls.live.emergency.youinsh.cn/emergency/1578735755.m3u8"
+        },
+        "user_info": {
+            "user_id": "visitorBRMNKS",
+            "name": "游客BRMNKS",
+            "image": "https://pili-vod.live.emergzency.youinsh.cn/static/system/images/user/user-default.png"
+        }
+    },
+    "code": 200
+}
+```
+
+
+
+## 报警--设置聊天审核开启关闭
+```
+POST  /api/v1/course/chat/set_chat_room_audit/{{alarm_info_id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|chat_room_audit|`str`|是|open打开,close关闭,one_munite一分钟, two_minute两分钟,three_minute三分钟, none_auto不自动发送|
+#### 请求示例
+```json
+POST  /api/v1/course/chat/set_chat_room_audit/1086/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "result": {},
+    "msg": "success",
+    "code": 200
+}
+```
+
+
+## 报警--发送新的聊天
+```
+POST  /api/v1/course/chat/new_chat/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|user_id|`str`|是|用户id|
+|name|`str`|是|用户名|
+|name|`str`|是|用户名|
+|image|`str`|是|用户头像|
+|msg_type|`str`|是|消息类型:image图片信息,text文本信息|
+|content|`str`|是|消息内容,当msg_type为image时，该参数为图片地址|
+#### 请求示例
+```json
+POST  /api/v1/course/chat/new_chat/
+
+Content-Type: application/json
+
+```
+### 返回
+```json
+{
+    "result": {
+            "id": 6,
+            "user_id": "visitor_1",
+            "name": "游客_efew",
+            "image": null,
+            "user_type": "visitor",
+            "status": "adopt",
+            "msg_type": "text",
+            "img_url": "",
+            "mime_type": null,
+            "live_channel": "1139",
+            "content": "555555",
+            "create_time": "2020-01-14T11:42:49.605299"
+            },
+    "code": 200
+}
+```
+
+
+## 报警--获取聊天list
+```
+GET  /api/v1/course/chat/chat_list/{{alarm_info_id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|status|`str`|否|消息状态:adopt通过,unadopt未通过, wait等待,默认返回所有|
+#### 请求示例
+```json
+GET  /api/v1/course/chat/chat_list/1086/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "result": [
+        {
+            "id": 6,
+            "user_id": "visitor_1",
+            "name": "游客_efew",
+            "image": null,
+            "user_type": "visitor",
+            "status": "adopt",
+            "msg_type": "text",
+            "img_url": "",
+            "mime_type": null,
+            "live_channel": "1139",
+            "content": "555555",
+            "create_time": "2020-01-14T11:42:49.605299"
+        },
+        {
+            "id": 5,
+            "user_id": "visitor_1",
+            "name": "游客_efew",
+            "image": null,
+            "user_type": "visitor",
+            "status": "wait",
+            "msg_type": "text",
+            "img_url": "",
+            "mime_type": null,
+            "live_channel": "1139",
+            "content": "44444",
+            "create_time": "2020-01-14T11:27:01.562123"
+        },
+        {
+            "id": 4,
+            "user_id": "visitor_1",
+            "name": "游客_efew",
+            "image": null,
+            "user_type": "visitor",
+            "status": "wait",
+            "msg_type": "text",
+            "img_url": "",
+            "mime_type": null,
+            "live_channel": "1139",
+            "content": "333333",
+            "create_time": "2020-01-14T11:21:33.928318"
+        },
+        {
+            "id": 3,
+            "user_id": "visitor_1",
+            "name": "游客_efew",
+            "image": null,
+            "user_type": "visitor",
+            "status": "wait",
+            "msg_type": "text",
+            "img_url": "",
+            "mime_type": null,
+            "live_channel": "1139",
+            "content": "222222",
+            "create_time": "2020-01-14T11:15:56.563776"
+        },
+        {
+            "id": 2,
+            "user_id": "visitor_1",
+            "name": "游客_efew",
+            "image": null,
+            "user_type": "visitor",
+            "status": "wait",
+            "msg_type": "text",
+            "img_url": "",
+            "mime_type": null,
+            "live_channel": "1139",
+            "content": "说点什么11111",
+            "create_time": "2020-01-14T11:01:42.881951"
+        }
+    ],
+    "code": 200,
+    "msg": "success"
+}
+```
