@@ -510,7 +510,7 @@ Content-Type: application/json
 
 ## 用户--修改用户信息
 ```
-POST  /api/v1/user/del_personnel/
+POST  /api/v1/user/up_personnel/
 ```
 ### 参数
 
@@ -524,7 +524,7 @@ POST  /api/v1/user/del_personnel/
 
 #### 请求示例
 ```json
-POST  /api/v1/user/del_personnel/
+POST  /api/v1/user/up_personnel/
 参数不修改的不用带入接口，修改哪个带入哪个
 Content-Type: application/json
 {
@@ -2161,5 +2161,218 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     ],
     "code": 200,
     "msg": "success"
+}
+```
+
+
+## 企业--有因管理员获取所有企业列表
+```
+GET  /api/v1/enterprise/enterprise_list/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+#### 请求示例
+```json
+GET  /api/v1/enterprise/enterprise_list/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "result": [
+        {
+            "id": 14, //企业id
+            "org_name": "卫华企业", //企业名称
+            "contacts": "", //联系人
+            "phone": "1392019392", //联系电话
+            "backend_logo": "", //企业logo
+            "org_intro": "", //企业简介
+            "create_time": "2020-01-19T10:48:26.728884", //创建时间
+            "username": "zhang66", //登陆账号
+            "userinfo_name": "卫华" //用户名称
+        },
+        {
+            "id": 13,
+            "org_name": "卫华企业",
+            "contacts": "",
+            "phone": "1392019392",
+            "backend_logo": "/Users/a1/Desktop/WechatIMG39.png",
+            "org_intro": "",
+            "create_time": "2020-01-19T10:28:53.770660",
+            "username": "zhang666",
+            "userinfo_name": "卫华"
+        },
+        {
+            "id": 12,
+            "org_name": "weihua003",
+            "contacts": "",
+            "phone": "13526286822",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-12-25T09:13:49.719186",
+            "username": "weihua003",
+            "userinfo_name": "weihua003"
+        },
+        {
+            "id": 11,
+            "org_name": "weihua002",
+            "contacts": "",
+            "phone": "18121287785",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-12-25T09:13:26.698062",
+            "username": "weihua002",
+            "userinfo_name": "weihua002"
+        },
+        {
+            "id": 9,
+            "org_name": "赵强企业",
+            "contacts": "",
+            "phone": "15221614819",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-12-05T14:10:55.931486",
+            "username": "zhaoqiang",
+            "userinfo_name": "赵强企业"
+        },
+        {
+            "id": 8,
+            "org_name": "卫华企业",
+            "contacts": "",
+            "phone": "1392019392",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-12-05T14:10:32.260344",
+            "username": "zhangweihua",
+            "userinfo_name": "卫华企业"
+        },
+        {
+            "id": 7,
+            "org_name": "智强企业",
+            "contacts": "",
+            "phone": "1392019392",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-12-05T14:09:56.767314",
+            "username": "zhangzhiqiang",
+            "userinfo_name": "智强企业"
+        },
+        {
+            "id": 6,
+            "org_name": "应急指挥企业",
+            "contacts": "",
+            "phone": "1233223",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-11-15T17:31:14.705074",
+            "username": "youin",
+            "userinfo_name": "应急指挥测试"
+        },
+        {
+            "id": 5,
+            "org_name": "亚浩企业",
+            "contacts": "",
+            "phone": "1233223",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-11-15T17:28:08.263005",
+            "username": "yahaoqiye",
+            "userinfo_name": "亚浩测试"
+        },
+        {
+            "id": 4,
+            "org_name": "宗凯企业",
+            "contacts": "",
+            "phone": "13920193922",
+            "backend_logo": null,
+            "org_intro": "",
+            "create_time": "2019-10-30T13:50:19.593989",
+            "username": "zongkaiqiye",
+            "userinfo_name": "宗凯测试"
+        }
+    ],
+    "code": 200,
+    "msg": "success",
+    "count": 12,
+    "next": "http://127.0.0.1:8000/api/v1/enterprise/enterprise_list/?page=2",
+    "previous": null
+}
+```
+
+
+## 企业--删除企业
+```
+POST  /api/v1/enterprise/enterprise_delete/{{enterprise_id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+
+#### 请求示例
+```json
+POST  /api/v1/enterprise/enterprise_delete/10/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+```
+### 返回
+```json
+{
+    "result": {},
+    "msg": "删除成功",
+    "code": 200
+}
+```
+
+
+## 企业--修改企业信息
+```
+POST  /api/v1/enterprise/enterprise_update/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|username|`str`|否|登陆账号|
+|password|`str`|否|登陆密码|
+|name|`str`|否|用户姓名|
+|phone|`str`|否|手机号码|
+|org_name|`str`|否|企业名称|
+|contacts|`str`|否|联系人|
+|org_intro|`str`|否|企业简介|
+|backend_logo|`file`|否|企业logo|
+
+#### 请求示例
+```json
+POST  /api/v1/enterprise/enterprise_update/
+参数不修改的不用带入接口，修改哪个带入哪个
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "result": {
+        "id": 6,
+        "org_name": "应急指挥企业",
+        "contacts": "",
+        "phone": "1233223",
+        "backend_logo": null,
+        "org_intro": "",
+        "create_time": "2019-11-15T17:31:14.705074",
+        "username": "youin",
+        "userinfo_name": "应急指挥测试"
+    },
+    "msg": "success",
+    "code": 200
 }
 ```
