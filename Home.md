@@ -211,7 +211,7 @@
   - [参数](#%E5%8F%82%E6%95%B0-51)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-51)
   - [返回](#%E8%BF%94%E5%9B%9E-51)
-- [直播--开启或者关闭直播功能](#%E7%9B%B4%E6%92%AD--%E5%BC%80%E5%90%AF%E6%88%96%E8%80%85%E5%85%B3%E9%97%AD%E7%9B%B4%E6%92%AD%E5%8A%9F%E8%83%BD)
+- [直播--开启或者关闭直播功能，开启关闭聊天功能](#%E7%9B%B4%E6%92%AD--%E5%BC%80%E5%90%AF%E6%88%96%E8%80%85%E5%85%B3%E9%97%AD%E7%9B%B4%E6%92%AD%E5%8A%9F%E8%83%BD%E5%BC%80%E5%90%AF%E5%85%B3%E9%97%AD%E8%81%8A%E5%A4%A9%E5%8A%9F%E8%83%BD)
   - [参数](#%E5%8F%82%E6%95%B0-52)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-52)
   - [返回](#%E8%BF%94%E5%9B%9E-52)
@@ -2419,7 +2419,7 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 
 
-## 直播--开启或者关闭直播功能
+## 直播--开启或者关闭直播功能，开启关闭聊天功能
 ```
 POST  /api/v1/course/living/turn_off/{{id}}/
 ```
@@ -2430,8 +2430,19 @@ POST  /api/v1/course/living/turn_off/{{id}}/
 |id|`int`|是|AlarmInfo表，的alarm id|
 |living_type|`str`|是|开启直播on 关闭直播off|
 |living_title|`str`|是|直播标题|
+|chat_room_audit|`str`|是|聊天审核功能，参数见下面说明默认为close|
+|chat_status|`int`|否|是否开启聊天功能，1开始默认，0关闭|
 
 #### 请求示例
+chat_room_audit：参数设置
+关闭 = "close"
+打开 = "open"
+一分钟 = "one_minute"
+二分钟 = "two_minute"
+三分钟 = "three_minute"
+不自动发送 = "none_auto"
+
+
 ```json
 POST  /api/v1/course/living/turn_off/{{id}}/
 Content-Type: application/json
