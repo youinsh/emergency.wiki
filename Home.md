@@ -179,6 +179,46 @@
   - [参数](#%E5%8F%82%E6%95%B0-43)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-43)
   - [返回](#%E8%BF%94%E5%9B%9E-43)
+- [报警--开启或者关闭当前报警的直播](#%E6%8A%A5%E8%AD%A6--%E5%BC%80%E5%90%AF%E6%88%96%E8%80%85%E5%85%B3%E9%97%AD%E5%BD%93%E5%89%8D%E6%8A%A5%E8%AD%A6%E7%9A%84%E7%9B%B4%E6%92%AD)
+  - [参数](#%E5%8F%82%E6%95%B0-44)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-44)
+  - [返回](#%E8%BF%94%E5%9B%9E-44)
+- [报警--直播获取房间信息](#%E6%8A%A5%E8%AD%A6--%E7%9B%B4%E6%92%AD%E8%8E%B7%E5%8F%96%E6%88%BF%E9%97%B4%E4%BF%A1%E6%81%AF)
+  - [参数](#%E5%8F%82%E6%95%B0-45)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-45)
+  - [返回](#%E8%BF%94%E5%9B%9E-45)
+- [报警--设置聊天审核开启关闭](#%E6%8A%A5%E8%AD%A6--%E8%AE%BE%E7%BD%AE%E8%81%8A%E5%A4%A9%E5%AE%A1%E6%A0%B8%E5%BC%80%E5%90%AF%E5%85%B3%E9%97%AD)
+  - [参数](#%E5%8F%82%E6%95%B0-46)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-46)
+  - [返回](#%E8%BF%94%E5%9B%9E-46)
+- [报警--发送新的聊天](#%E6%8A%A5%E8%AD%A6--%E5%8F%91%E9%80%81%E6%96%B0%E7%9A%84%E8%81%8A%E5%A4%A9)
+  - [参数](#%E5%8F%82%E6%95%B0-47)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-47)
+  - [返回](#%E8%BF%94%E5%9B%9E-47)
+- [报警--获取聊天list](#%E6%8A%A5%E8%AD%A6--%E8%8E%B7%E5%8F%96%E8%81%8A%E5%A4%A9list)
+  - [参数](#%E5%8F%82%E6%95%B0-48)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-48)
+  - [返回](#%E8%BF%94%E5%9B%9E-48)
+- [企业--有因管理员获取所有企业列表](#%E4%BC%81%E4%B8%9A--%E6%9C%89%E5%9B%A0%E7%AE%A1%E7%90%86%E5%91%98%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E4%BC%81%E4%B8%9A%E5%88%97%E8%A1%A8)
+  - [参数](#%E5%8F%82%E6%95%B0-49)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-49)
+  - [返回](#%E8%BF%94%E5%9B%9E-49)
+- [企业--删除企业](#%E4%BC%81%E4%B8%9A--%E5%88%A0%E9%99%A4%E4%BC%81%E4%B8%9A)
+  - [参数](#%E5%8F%82%E6%95%B0-50)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-50)
+  - [返回](#%E8%BF%94%E5%9B%9E-50)
+- [企业--修改企业信息](#%E4%BC%81%E4%B8%9A--%E4%BF%AE%E6%94%B9%E4%BC%81%E4%B8%9A%E4%BF%A1%E6%81%AF)
+  - [参数](#%E5%8F%82%E6%95%B0-51)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-51)
+  - [返回](#%E8%BF%94%E5%9B%9E-51)
+- [直播--开启或者关闭直播功能](#%E7%9B%B4%E6%92%AD--%E5%BC%80%E5%90%AF%E6%88%96%E8%80%85%E5%85%B3%E9%97%AD%E7%9B%B4%E6%92%AD%E5%8A%9F%E8%83%BD)
+  - [参数](#%E5%8F%82%E6%95%B0-52)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-52)
+  - [返回](#%E8%BF%94%E5%9B%9E-52)
+- [直播--观看直播页面所需参数](#%E7%9B%B4%E6%92%AD--%E8%A7%82%E7%9C%8B%E7%9B%B4%E6%92%AD%E9%A1%B5%E9%9D%A2%E6%89%80%E9%9C%80%E5%8F%82%E6%95%B0)
+  - [参数](#%E5%8F%82%E6%95%B0-53)
+    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-53)
+  - [返回](#%E8%BF%94%E5%9B%9E-53)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -2376,3 +2416,82 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
     "code": 200
 }
 ```
+
+
+
+## 直播--开启或者关闭直播功能
+```
+POST  /api/v1/course/living/turn_off/{{id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|id|`int`|是|AlarmInfo表，的alarm id|
+|living_type|`str`|是|开启直播on 关闭直播off|
+|living_title|`str`|是|直播标题|
+
+#### 请求示例
+```json
+POST  /api/v1/course/living/turn_off/{{id}}/
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "code": 200,
+    "result": {}
+}
+```
+
+## 直播--观看直播页面所需参数
+```
+GET  /api/v1/course/living/video_info/{{id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|id|`int`|是|AlarmInfo表，的alarm id|
+
+#### 请求示例
+```json
+GET  /api/v1/course/living/video_info/{{id}}/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "result": {
+        "id": 1086,//alarm_id
+        "alarm_area": "上海市闵行区红松路101-1",//报警地区
+        "living_on": true,//是否直播中
+        "living_title": "开始直播咯",//直播标题
+        "course": {
+            "id": 44,//course_id
+            "video_id": "595e017e1a6d11eabc5100163e0035bf",
+            "title": "a",//房间标题
+            "description": "af",//房间介绍
+            "video_image": ""//房间图片
+        },
+        "channel_info": {
+            "id": 1082,//流id
+            "chat_room_id": "5e19988b21b47e00735c8d2a",//聊天房间id
+            "url_rtmp": "rtmp://pili-live-rtmp.live.emergency.youinsh.cn/emergency/1578735755/",//rtmp流地址
+            "url_flv": "https://pili-live-hdl.live.emergency.youinsh.cn/emergency/1578735755.flv",
+            "url_hls": "https://pili-live-hls.live.emergency.youinsh.cn/emergency/1578735755.m3u8"
+        },
+        "user_info": {
+            "name": "游客BRMNKS",//登录用户名字
+            "image": "https://pili-vod.live.emergzency.youinsh.cn/static/system/images/user/user-default.png"//用户头像
+        }
+    },
+    "code": 200
+}
