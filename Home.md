@@ -211,14 +211,15 @@
   - [参数](#%E5%8F%82%E6%95%B0-51)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-51)
   - [返回](#%E8%BF%94%E5%9B%9E-51)
-- [直播--开启或者关闭直播功能，开启关闭聊天功能](#%E7%9B%B4%E6%92%AD--%E5%BC%80%E5%90%AF%E6%88%96%E8%80%85%E5%85%B3%E9%97%AD%E7%9B%B4%E6%92%AD%E5%8A%9F%E8%83%BD%E5%BC%80%E5%90%AF%E5%85%B3%E9%97%AD%E8%81%8A%E5%A4%A9%E5%8A%9F%E8%83%BD)
+- [直播--获取当前报警的直播设置状态](#%E7%9B%B4%E6%92%AD--%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%8A%A5%E8%AD%A6%E7%9A%84%E7%9B%B4%E6%92%AD%E8%AE%BE%E7%BD%AE%E7%8A%B6%E6%80%81)
   - [参数](#%E5%8F%82%E6%95%B0-52)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-52)
   - [返回](#%E8%BF%94%E5%9B%9E-52)
+  - [返回](#%E8%BF%94%E5%9B%9E-53)
 - [直播--观看直播页面所需参数](#%E7%9B%B4%E6%92%AD--%E8%A7%82%E7%9C%8B%E7%9B%B4%E6%92%AD%E9%A1%B5%E9%9D%A2%E6%89%80%E9%9C%80%E5%8F%82%E6%95%B0)
   - [参数](#%E5%8F%82%E6%95%B0-53)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-53)
-  - [返回](#%E8%BF%94%E5%9B%9E-53)
+  - [返回](#%E8%BF%94%E5%9B%9E-54)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -2417,6 +2418,38 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 }
 ```
 
+
+
+## 直播--获取当前报警的直播设置状态
+```
+GET  /api/v1/course/living/turn_off/{{id}}/
+```
+### 参数
+
+|名称|类型|是否必须|描述|
+|----|----|----|----|
+|id|`int`|是|AlarmInfo表，的alarm id|
+
+#### 请求示例
+```json
+GET  /api/v1/course/living/turn_off/{{id}}/
+
+Content-Type: application/json
+
+Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+```
+### 返回
+```json
+{
+    "msg": "success",
+    "code": 200,
+    "result": {
+        "living_title": "开始直播咯",//直播标题
+        "living_on": true,//是否开启直播
+        "chat_room_audit": "close",//是否开启聊天审核
+        "chat_status": true//是否开启聊天功能
+    }
+}
 
 
 ## 直播--开启或者关闭直播功能，开启关闭聊天功能
