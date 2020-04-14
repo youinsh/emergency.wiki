@@ -187,39 +187,35 @@
   - [参数](#%E5%8F%82%E6%95%B0-45)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-45)
   - [返回](#%E8%BF%94%E5%9B%9E-45)
-- [报警--设置聊天审核开启关闭](#%E6%8A%A5%E8%AD%A6--%E8%AE%BE%E7%BD%AE%E8%81%8A%E5%A4%A9%E5%AE%A1%E6%A0%B8%E5%BC%80%E5%90%AF%E5%85%B3%E9%97%AD)
+- [报警--发送新的聊天](#%E6%8A%A5%E8%AD%A6--%E5%8F%91%E9%80%81%E6%96%B0%E7%9A%84%E8%81%8A%E5%A4%A9)
   - [参数](#%E5%8F%82%E6%95%B0-46)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-46)
   - [返回](#%E8%BF%94%E5%9B%9E-46)
-- [报警--发送新的聊天](#%E6%8A%A5%E8%AD%A6--%E5%8F%91%E9%80%81%E6%96%B0%E7%9A%84%E8%81%8A%E5%A4%A9)
+- [报警--获取聊天list](#%E6%8A%A5%E8%AD%A6--%E8%8E%B7%E5%8F%96%E8%81%8A%E5%A4%A9list)
   - [参数](#%E5%8F%82%E6%95%B0-47)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-47)
   - [返回](#%E8%BF%94%E5%9B%9E-47)
-- [报警--获取聊天list](#%E6%8A%A5%E8%AD%A6--%E8%8E%B7%E5%8F%96%E8%81%8A%E5%A4%A9list)
+- [企业--有因管理员获取所有企业列表](#%E4%BC%81%E4%B8%9A--%E6%9C%89%E5%9B%A0%E7%AE%A1%E7%90%86%E5%91%98%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E4%BC%81%E4%B8%9A%E5%88%97%E8%A1%A8)
   - [参数](#%E5%8F%82%E6%95%B0-48)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-48)
   - [返回](#%E8%BF%94%E5%9B%9E-48)
-- [企业--有因管理员获取所有企业列表](#%E4%BC%81%E4%B8%9A--%E6%9C%89%E5%9B%A0%E7%AE%A1%E7%90%86%E5%91%98%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E4%BC%81%E4%B8%9A%E5%88%97%E8%A1%A8)
+- [企业--删除企业](#%E4%BC%81%E4%B8%9A--%E5%88%A0%E9%99%A4%E4%BC%81%E4%B8%9A)
   - [参数](#%E5%8F%82%E6%95%B0-49)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-49)
   - [返回](#%E8%BF%94%E5%9B%9E-49)
-- [企业--删除企业](#%E4%BC%81%E4%B8%9A--%E5%88%A0%E9%99%A4%E4%BC%81%E4%B8%9A)
+- [企业--修改企业信息](#%E4%BC%81%E4%B8%9A--%E4%BF%AE%E6%94%B9%E4%BC%81%E4%B8%9A%E4%BF%A1%E6%81%AF)
   - [参数](#%E5%8F%82%E6%95%B0-50)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-50)
   - [返回](#%E8%BF%94%E5%9B%9E-50)
-- [企业--修改企业信息](#%E4%BC%81%E4%B8%9A--%E4%BF%AE%E6%94%B9%E4%BC%81%E4%B8%9A%E4%BF%A1%E6%81%AF)
+- [直播--获取当前报警的直播设置状态](#%E7%9B%B4%E6%92%AD--%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%8A%A5%E8%AD%A6%E7%9A%84%E7%9B%B4%E6%92%AD%E8%AE%BE%E7%BD%AE%E7%8A%B6%E6%80%81)
   - [参数](#%E5%8F%82%E6%95%B0-51)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-51)
   - [返回](#%E8%BF%94%E5%9B%9E-51)
-- [直播--获取当前报警的直播设置状态](#%E7%9B%B4%E6%92%AD--%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%8A%A5%E8%AD%A6%E7%9A%84%E7%9B%B4%E6%92%AD%E8%AE%BE%E7%BD%AE%E7%8A%B6%E6%80%81)
+  - [返回](#%E8%BF%94%E5%9B%9E-52)
+- [直播--观看直播页面所需参数](#%E7%9B%B4%E6%92%AD--%E8%A7%82%E7%9C%8B%E7%9B%B4%E6%92%AD%E9%A1%B5%E9%9D%A2%E6%89%80%E9%9C%80%E5%8F%82%E6%95%B0)
   - [参数](#%E5%8F%82%E6%95%B0-52)
     - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-52)
-  - [返回](#%E8%BF%94%E5%9B%9E-52)
   - [返回](#%E8%BF%94%E5%9B%9E-53)
-- [直播--观看直播页面所需参数](#%E7%9B%B4%E6%92%AD--%E8%A7%82%E7%9C%8B%E7%9B%B4%E6%92%AD%E9%A1%B5%E9%9D%A2%E6%89%80%E9%9C%80%E5%8F%82%E6%95%B0)
-  - [参数](#%E5%8F%82%E6%95%B0-53)
-    - [请求示例](#%E8%AF%B7%E6%B1%82%E7%A4%BA%E4%BE%8B-53)
-  - [返回](#%E8%BF%94%E5%9B%9E-54)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -2038,32 +2034,6 @@ Content-Type: application/json
 
 
 
-## 报警--设置聊天审核开启关闭
-```
-POST  /api/v1/course/chat/set_chat_room_audit/{{alarm_info_id}}/
-```
-### 参数
-
-|名称|类型|是否必须|描述|
-|----|----|----|----|
-|chat_room_audit|`str`|是|open打开,close关闭,one_munite一分钟, two_minute两分钟,three_minute三分钟, none_auto不自动发送|
-#### 请求示例
-```json
-POST  /api/v1/course/chat/set_chat_room_audit/1086/
-
-Content-Type: application/json
-
-Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-```
-### 返回
-```json
-{
-    "result": {},
-    "msg": "success",
-    "code": 200
-}
-```
-
 
 ## 报警--发送新的聊天
 ```
@@ -2518,6 +2488,8 @@ Authorization: jwt xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
         "alarm_area": "上海市闵行区红松路101-1",//报警地区
         "living_on": true,//是否直播中
         "living_title": "开始直播咯",//直播标题
+        "chat_status": true,//是否开启聊天
+        "chat_room_audit":"close",//聊天审核是否开启
         "course": {
             "id": 44,//course_id
             "video_id": "595e017e1a6d11eabc5100163e0035bf",
